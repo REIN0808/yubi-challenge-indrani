@@ -1,6 +1,6 @@
 # SUBMISSION — mmx: A–S quoting with a learned PPO overlay
 
-**Candidate:** `<NAME>` · **Roll:** `<ROLL>` · **Repo:** `<REPO_URL>` · **Commit:** `<COMMIT_SHA>`
+**Candidate:** Indrani Yadav · **Roll:** 23BRS1371 · **Repo:** https://github.com/REIN0808/yubi-challenge-indrani · **Commit:** cb64ccabff1d1eab73be0db1a782749be1655a56 (code freeze; the commit after it fills this line in)
 
 ## Problem
 
