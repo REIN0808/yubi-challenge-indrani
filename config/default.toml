@@ -1,0 +1,54 @@
+# mmx: engine, policy, and training configuration.
+# Everything is per-run derived; there is no fixed calibration tape.
+
+[engine]
+steps = 3000
+initial_mid = 10000
+book_half_window = 256
+noise_rate = 0.7
+noise_max_distance = 3
+noise_qty = 1
+informed_mu = 0.02
+informed_alpha = 0.03
+informed_beta = 0.02
+informed_min_edge = 1
+informed_qty = 2
+jump_prob = 0.03
+jump_scale = 1
+momentum_k = 3
+momentum_rate = 0.5
+momentum_qty = 1
+rival_makers = 2
+rival_half_width = 2
+rival_qty = 3
+max_position = 8
+loss_budget = 4000
+drawdown_limit = 200
+
+[policy]
+gamma = 0.1
+kappa = 1.5
+sigma_ewma = 0.05
+sigma_floor = 0.5
+sigma_window = 64
+max_position = 8
+base_size = 1
+min_half_spread = 1
+spread_multipliers = [0.6, 1.2, 2.4]
+skew_multipliers = [0.0, 1.0, 2.0]
+sizes = [1, 2, 3]
+inventory_penalty = 0.5
+spread_penalty = 0.05
+
+[training]
+iters = 40
+rollout_steps = 512
+epochs = 4
+batch_size = 64
+gamma = 0.99
+gae_lambda = 0.95
+clip = 0.2
+entropy_coef = 0.01
+value_coef = 0.5
+lr = 0.001
+seed = 7

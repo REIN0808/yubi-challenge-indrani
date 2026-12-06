@@ -1,0 +1,21 @@
+[package]
+name = "mmx-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mmx"
+path = "src/main.rs"
+
+[dependencies]
+mmx-engine.workspace = true
+mmx-policy.workspace = true
+clap.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
